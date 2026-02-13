@@ -1,6 +1,4 @@
-# Crossing-Lines-For-Authentic-Connection-
-Adopting Radical Self-Love to Move Towards Creating a World Based on Unconditional Love
-[crossing_lines_comic.html](https://github.com/user-attachments/files/25299519/crossing_lines_comic.html)
+[crossing_lines_comic.html](https://github.com/user-attachments/files/25300266/crossing_lines_comic.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -525,27 +523,23 @@ Adopting Radical Self-Love to Move Towards Creating a World Based on Uncondition
                     </div>
 
                     <div class="dialog-bubble right">
-                        <p class="dialog-text"><strong>Alex:</strong> "No way! Me too! I felt like for once, someone actually understood what it's like..."</p>
+                        <p class="dialog-text"><strong>Alex:</strong> "No way! Me too! I felt like for once, someone understands the importance of focusing on the accessibility needs of people with disabilities, especially because I have autism too."</p>
                     </div>
 
                     <div class="dialog-bubble">
-                        <p class="dialog-text"><strong>Maya:</strong> "...to need accommodations and support systems that actually work?"</p>
+                        <p class="dialog-text"><strong>Maya:</strong> "Wait—you're autistic? I am too! I was just diagnosed last year. It explained so much about my life."</p>
                     </div>
 
                     <div class="dialog-bubble right">
-                        <p class="dialog-text"><strong>Alex:</strong> "Yes! And speaking of understanding... this might sound random, but are you autistic? I am, and sometimes I can just tell..."</p>
-                    </div>
-
-                    <div class="dialog-bubble">
-                        <p class="dialog-text"><strong>Maya:</strong> "Oh my gosh, yes! I was just diagnosed last year. It explained so much about my life."</p>
+                        <p class="dialog-text"><strong>Alex:</strong> "That's why this candidate mattered so much to me. Finally, someone who gets that we need accommodations and support systems that actually work."</p>
                     </div>
 
                     <div class="dialog-bubble right">
-                        <p class="dialog-text"><strong>Alex:</strong> "This is amazing. We come from such different worlds—I mean, I can see your work badge, and I know I come from privilege—but we have so much in common where it really matters."</p>
+                        <p class="dialog-text"><strong>Alex:</strong> "It's been hard for me to create genuine friendships because I come from a lot of privilege and I haven't faced any financial struggles like a lot of my peers in the disability community, which has maybe made my life easier in some ways, but I feel pretty isolated and lonely in my own family's bubble, and I hope we can remain friends..."</p>
                     </div>
 
                     <div class="dialog-bubble">
-                        <p class="dialog-text"><strong>Maya:</strong> "I was just thinking the same thing. Like... our external circumstances are so different, but here we are, connecting over what makes us human."</p>
+                        <p class="dialog-text"><strong>Maya:</strong> "It's definitely a struggle to have a disability and also have to keep working everyday, but I hope we can remain friends as well. People in the disability community have to stick with each other, even if we have these other differences."</p>
                     </div>
                 </div>
 
